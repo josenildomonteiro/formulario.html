@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Formulário</title>
+    </head>
+    <body>
+        <h1>Pesquisa de Satisfação</h1>
+        <form action="https://github.com/josenildomonteiro/tenista/blob/main/tenistas.html" method="POST">
+            <section>
+                <h2>Dados pessoais</h2>
+            <p> 
+                <label for="login">Nome</label>
+                <input type="text" placeholder="Seu nome" id="login"/>
+            </p>
+            <p> 
+                <label for="login">E-mail</label>
+                <input type="email" placeholder="Seu e-mail" id="login"/>
+            </p>
+            <p>
+                <Label for="Telefone">Telefone</Label>
+                <input type="tel" placeholder="Telefone para contato"id="Telefone"/>
+            </p>
+            </section> 
+            <section>
+            <h2>Avaliação do atendimento</h2>           
+            <P>Quão satisfeito você está com nosso atendimento?
+             <input type="radio" id="Muito-satisfeito" name="atendimento"/>
+             <label for="Muito-satisfeito">Muito Satisfeito</label>
+             <input type="radio" id="satisfeito" name="atendimento"/>
+             <label for="satisfeito">Satisfeito</label>
+             <input type="radio" id="Neutro" name="atendimento"/>
+             <label for="Neutro">Neutro</label>
+             <input type="radio" id="Insatisfeito" name="atendimento"/>
+             <label for="Insatisfeito">Insatisfeito</label>
+            </P>
+            <P>O que podemos melhorar?
+             <input type="radio" id="qualidade do serviço"/>
+             <label for="qualidade do serviço">Qualidade do serviço</label>
+             <input type="radio" id="Agilidade no atentimento"/>
+             <label for="Agilidade no atendimento">Agilidade no atendimento</label>
+             <input type="radio" id="Preçodo serviço"/>
+             <label for="Preço do serviço">Preço do Serviço</label>
+             <input type="radio" id="Suporte ao usuário"/>
+             <label for="Suporte ao usuário">Suporte ao usuário</label>
+            </P>
+            <p>
+                Você recomendaria nosso serviço a um amigo?
+                <select>                    
+                    <option>Recomendaria muito</option>
+                    <option>Recomendaria</opition>  
+                    <option>Recomendaria pouco</option>
+                    <option>Não recomendaria</option>
+                </select>
+            </p>
+            <p>
+                <input type="checkbox" id="termos"/>
+                <label for="termos">Você autoriza compartilhar suas respostas com terceiros?</label>
+            </p>
+            </section>
+            <input type="submit"value="Enviar"/>
+        </form>
+    </body>
+</html>
